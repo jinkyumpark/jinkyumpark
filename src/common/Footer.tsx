@@ -14,7 +14,7 @@ const Footer: React.FC<{ compact?: boolean }> = ({compact = false}) => {
             </div>
 
             <div className="col-12 col-sm-6 col-md-4 p-0 pt-4 pt-md-0 text-end" style={{display: 'flex', flexWrap: 'nowrap', justifyContent: 'flex-end', alignItems: 'center'}}>
-                <a className="text-muted ms-1 me-1 hover-effect" href="https://minion.toss.im/BjYRPHFt" target='_blank'
+                <a className="text-muted ms-1 me-1 hover-effect" href="https://apps.apple.com/app/lost-things/id6843292328" target='_blank'
                    rel="noreferrer">
                     <Image src={WebsiteIcon.lostThings} alt=''/>
                 </a>

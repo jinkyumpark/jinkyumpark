@@ -15,6 +15,11 @@ const portfolioLostThings: Product = {
 	icon: WebsiteIcon.lostThings,
 	link: [
 		{
+			link: 'https://apps.apple.com/app/lost-things/id6843292328',
+			icon: WebsiteIcon.appleAppstore,
+			border: false,
+		},
+		{
 			link: 'https://lost.booksitout.com',
 			icon: WebsiteIcon.googleChrome,
 			border: false,
