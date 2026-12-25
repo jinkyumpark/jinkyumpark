@@ -13,13 +13,10 @@ interface Product {
 
     description: ProductDescription
     features: string[]
-    demoImages: string[]
 
     technologyUsed: Technology[]
     challenges: string[]
     participants: ProductParticipant[]
-
-    developmentStartDate?: Date
 
     explanations: string[]
 }
@@ -32,7 +29,6 @@ interface ProductName {
 
 interface ProductDescription {
     short: string
-    medium: string
     long: string
 }
 

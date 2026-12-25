@@ -24,11 +24,6 @@ const portfolioSubstrack: Product = {
     ],
     description: {
         short: `넘쳐나는 구독 서비스, 쉽게 관리하기`,
-        medium: `
-		내가 언제 어떤 이런 서비스를 구독했는지, 헷갈리지 않으세요? 
-		<br/>
-		구독 돌보미가 구독을 쉽고 편하게 관리해 드려요.
-		`,
         long: `
             필요해서 구독했는데 더 이상 쓰지 않거나, 이번달만 쓰고 해지하려 했는데 까먹거나,
             꼭 필요하고 편한 구독 서비스지만, 너무 많아 점점 관리하기 힘들지 않으세요?
@@ -52,7 +47,6 @@ const portfolioSubstrack: Product = {
         '한국, 미국, 일본 등의 구독 서비스와 요금제 둘러보기',
         '홈 화면 위젯과 Siri로 확인하고 추가하기',
     ],
-    demoImages: [demo],
     technologyUsed: [
         TechnologyData.swift,
         TechnologyData.swiftUI,
@@ -71,8 +65,6 @@ const portfolioSubstrack: Product = {
             position: 'Developer'
         }
     ],
-
-    developmentStartDate: new Date('2023-06-29'),
     thumbnailImage: demo,
     detailImage: demo,
 

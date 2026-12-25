@@ -25,15 +25,9 @@ const portfolioPurrfitTracker: Product = {
 	
 	thumbnailImage: demo,
 	detailImage: demo,
-	demoImages: [demo],
 
 	description: {
 		short: '내 수입, 쉽게 관리하기',
-		medium: `
-		다양한 곳에서 들어오는 내 수입을 관리하고 기록하고 싶으세요?
-		<br/>
-		수입을 쉽게 기록하고 통계도 제공받아 보세요!
-		`,
 		long: `
 			"월급만으론 부족하다!"
 			<br/>

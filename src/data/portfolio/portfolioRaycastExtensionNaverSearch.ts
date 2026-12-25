@@ -31,11 +31,8 @@ const portfolioRaycastExtensionNaverSearch: Product = {
         `Open Source에 기여하는게 처음이라 PR을 올린 뒤에 리뷰를 받았는데, 이 수정 사항을 어떻게 다시 PR에 반영해야 할지 등 기초적인 것에서 생각보다 헤맸습니다.`
     ],
 
-    demoImages: [],
-
     description: {
         short: `Raycast 네이버 검색 Extension에 기능 추가 PR`,
-        medium: ``,
         long: `
             기존에 있던 Raycast 네이버 검색 Extension에 선택한 키워드를 바로 네이버 검색할 수 있는 기능을 추가했습니다. 
             해당 기능은 단축키 할당하거나 검색하고 싶은 단어를 마우스로 선택한 채로 Raycast에서 해당 명령어를 실행해 사용할 수 있습니다.
@@ -44,7 +41,6 @@ const portfolioRaycastExtensionNaverSearch: Product = {
     },
 
     detailImage: thumbnail,
-    developmentStartDate: undefined,
     explanations: [],
 
     features: [

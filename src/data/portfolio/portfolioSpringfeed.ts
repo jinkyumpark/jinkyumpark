@@ -25,7 +25,6 @@ const portfolioSpringfeed: Product = {
 
     description: {
         short: `국비지원학원 프로젝트, 인스타그램을 참고한 SNS`,
-        medium: ``,
         long: `
             국비지원학원에서 조별로 진행한 프로젝트입니다.<br/><br/>
             일정에 맞춰 개발해 보면서 처음 요구사항 분석이나 API 명세서를 잘 작성하는 것의 중요성에 대해 느꼈고,
@@ -40,8 +39,6 @@ const portfolioSpringfeed: Product = {
         '다른 유저가 내 게시글, 스토리에 좋아요 누르면 알림',
         '인기 게시글 열람',
     ],
-
-    demoImages: [],
 
     technologyUsed: [
         TechnologyData.java,

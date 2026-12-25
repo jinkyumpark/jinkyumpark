@@ -29,7 +29,6 @@ const portfolioEveryonesGarden: Product = {
 
 	description: {
 		short: `농업 농진대회 수상, 전국 각지의 텃밭을 1곳에 모아보기`,
-		medium: ``,
 		long: `
 			Back 개발자 2명, Front 개발자 2명, Design 1명과 진행한 농립축산부 농업 경진대회 우수상 수상작입니다.
 			<br/>
@@ -40,7 +39,6 @@ const portfolioEveryonesGarden: Product = {
 	},
 
 	features: ['지도상에서 분양중인 공공/민간 텃밭 모아 보기', '내 텃밭 등록하고 관리하기', '월별 키우면 좋을 작물 추천받기'],
-	demoImages: [demo2],
 	technologyUsed: [
 		TechnologyData.java,
 		TechnologyData.spring,

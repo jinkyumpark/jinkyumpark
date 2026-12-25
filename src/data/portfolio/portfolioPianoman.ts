@@ -25,7 +25,6 @@ const portfolioPianoman: Product = {
 	detailImage: demo,
 	description: {
 		short: '음악하는 모든 분을 위한, 단 1개의 앱.',
-		medium: `내 연습 기록부터, 메트로놈, 녹음까지.<br/>\음악하면서 필요한 여러 기능을 1개의 앱에서 누려 보세요.`,
 		long: '내 연습 기록부터, 메트로놈, 녹음까지.<br/>\음악하면서 필요한 여러 기능을 1개의 앱에서 누려 보세요.',
 	},
 	features: [
@@ -34,7 +33,6 @@ const portfolioPianoman: Product = {
 		'오늘과 이번 달 연습 시간, 최근 연습 기록 확인',
 		'iCloud로 기기 간 동기화',
 	],
-	demoImages: [],
 	technologyUsed: [],
 	challenges: [],
 	participants: [

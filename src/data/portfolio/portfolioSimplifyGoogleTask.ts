@@ -27,10 +27,8 @@ const portfolioSimplifyGoogleTask: Product = {
     ],
     thumbnailImage: demo,
     detailImage: demo,
-    demoImages: [],
     description: {
         short: `구글 테스크의 UI를 청소`,
-        medium: `필요 없는 정보들이 넘치는 상단바나,<br/>새로고침 할 때 마다 나오는 왼쪽 메뉴를 가려서<br/>TODO에만 집중할 수 있게 도와줍니다.`,
         long: `필요 없는 정보들이 넘치는 상단바나, 새로고침 할 때 마다 나오는 왼쪽 메뉴를 가려서 TODO에만 집중할 수 있게 도와줍니다.`
     },
     features: ["구글 테스트의 일부 UI를 가려서 TODO에만 집중할 수 있게 함"],

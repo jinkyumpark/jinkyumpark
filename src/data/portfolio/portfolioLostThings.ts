@@ -32,9 +32,6 @@ const portfolioLostThings: Product = {
 	],
 	description: {
 		short: `앱인토스, 여러 곳의 분실물을 1곳에서`,
-		medium: `
-			토스 앱 안에서 동작하는 분실물 찾기 미니앱.
-			경찰청 분실물 데이터를 활용해 잃어버린 물건을 쉽게 찾을 수 있도록 도와줍니다.`,
 		long: `
 			지갑, 휴대폰, 가방 등 잃어버린 물건을 찾고 싶을 때,
 			토스 앱에서 바로 분실물을 검색하고 저장할 수 있는 미니앱입니다.
@@ -56,7 +53,6 @@ const portfolioLostThings: Product = {
 		'관심 있는 분실물 저장하고 공유하기',
 		'iOS 앱, 웹, 토스에서 모두 사용',
 	],
-	demoImages: [],
 	technologyUsed: [TechnologyData.typescript, TechnologyData.react],
 	challenges: [],
 	participants: [

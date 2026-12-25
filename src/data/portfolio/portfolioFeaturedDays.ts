@@ -26,11 +26,6 @@ const portfolioFeaturedDays: Product = {
     detailImage: demo,
     description: {
         short: `기억하고 싶은 날들을 기록하세요`,
-        medium: `
-            군대에 가기 전, 결혼기념일, 아이의 첫 생일, 정년, 평균 수명까지.
-            <br/>
-            인생에 중요한 여러 날들을 등록해 관리해 보세요.
-        `,
         long: `
             인생에서 중요한 날을 돌아보며 정리하고 싶을 때가 있습니다.
             <br/>
@@ -48,7 +43,6 @@ const portfolioFeaturedDays: Product = {
         '카테고리별로 원하는 시점에 알림',
         '위젯, 실시간 현황, Apple Watch에서 남은 날 확인',
     ],
-    demoImages: [],
     technologyUsed: [
         TechnologyData.swift,
         TechnologyData.swiftUI,

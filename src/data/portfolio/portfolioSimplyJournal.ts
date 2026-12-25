@@ -16,7 +16,6 @@ const portfolioSimplyJournal: Product = {
 	link: [],
 	description: {
 		short: `매일 간단하게 한 줄씩이라도, 일기로 추억하게`,
-		medium: ``,
 		long: `
         우연히 옛날 일기를 발견해 읽었는데, 너무 즐거워 일기를 쓰기로 했습니다. 
         하지만 의외로 마땅한 서비스가 없어 직접 만들었습니다.
@@ -29,7 +28,6 @@ const portfolioSimplyJournal: Product = {
 		'공유를 허용한 내 일기를 공유',
 		'다른 사람을 팔로우해서 서로 일기 공유',
 	],
-	demoImages: [],
 	technologyUsed: [],
 	challenges: [],
 	participants: [

@@ -18,11 +18,9 @@ const portfolioBeautyIndustry: Product = {
 	detailImage: demo,
 	description: {
 		short: '미용업계 종사자들을 위한 쉽고 편한 채용 플렛폼',
-		medium: '',
 		long: '',
 	},
 	features: [],
-	demoImages: [],
 	technologyUsed: [],
 	challenges: [],
 	participants: [

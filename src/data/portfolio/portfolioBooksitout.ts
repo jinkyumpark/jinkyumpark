@@ -32,9 +32,6 @@ const portfolioBooksitout: Product = {
 	],
 	description: {
 		short: `책벌레들의 독서생활을 조금 더 편하게`,
-		medium: `
-			실제 출시를 목표로 개발중인 B2C 독서 플렛폼. 
-			독서가 취미라 다양한 Pain Point이 보여 이를 해결하려 했습니다.`,
 		long: `
 			좋아하는 책을 찾고, 읽고, 기록하고.
 			이 모든 과정이 더 편할 수는 없을까요?
@@ -58,7 +55,6 @@ const portfolioBooksitout: Product = {
 		'Notion, Obsidian으로 독서 기록 내보내기',
 		'Apple Watch 앱, 위젯, Siri로 바로 기록하고 확인',
 	],
-	demoImages: [],
 	technologyUsed: [TechnologyData.java, TechnologyData.kotlin, TechnologyData.spring, TechnologyData.springSecurity, TechnologyData.springCloud, TechnologyData.gradle, TechnologyData.react, TechnologyData.redux, TechnologyData.bootstrap, TechnologyData.python],
 	challenges: [
 		`
