@@ -21,11 +21,6 @@ const portfolioFeaturedDays: Product = {
             icon: WebsiteIcon.appleAppstore,
             border: false,
         },
-        {
-            link: 'https://github.com/booksitout/featured-days',
-            icon: WebsiteIcon.github,
-            border: false,
-        },
     ],
     thumbnailImage: demo,
     detailImage: demo,

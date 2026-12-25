@@ -3,7 +3,6 @@ import ProductStatus from "../../model/ProductStatus"
 
 import icon from '../../images/icons/boldPeople.png'
 import demo from '../../images/demo/boldPoeple.jpeg'
-import WebsiteIcon from "../websiteIcon"
 
 const portfolioBoldPeople: Product = {
 	id: 5,
@@ -14,23 +13,7 @@ const portfolioBoldPeople: Product = {
 		url: 'bold-people',
 	},
 	icon: icon,
-	link: [
-		{
-			link: 'https://boldpeople.jinkyumpark.com',
-			icon: WebsiteIcon.boldPeople,
-			border: false
-		},
-		{
-			link: 'https://github.com/jinkyumpark/bold-people-front',
-			icon: WebsiteIcon.github,
-			border: false
-		},
-		{
-			link: 'https://github.com/jinkyumpark/bold-people-back',
-			icon: WebsiteIcon.github,
-			border: false
-		},
-	],
+	link: [],
 	thumbnailImage: demo,
 	detailImage: demo,
 	description: {

@@ -14,7 +14,7 @@ const PortfolioDifficultyCard: React.FC<{ product: Product }> = ({product}) => {
                 <ListContainer>
                     {
                         product.challenges.map((challenge) => {
-                            return <ListItem>{parse(challenge)}</ListItem>
+                            return <ListItem key={challenge}>{parse(challenge)}</ListItem>
                         })
                     }
                 </ListContainer>

@@ -29,21 +29,6 @@ const portfolioBooksitout: Product = {
 			icon: WebsiteIcon.toss,
 			border: false,
 		},
-		{
-			link: 'https://github.com/booksitout/booksitout-client',
-			icon: WebsiteIcon.github,
-			border: false,
-		},
-		{
-			link: 'https://github.com/booksitout/booksitout-server',
-			icon: WebsiteIcon.github,
-			border: false,
-		},
-		{
-			link: 'https://github.com/booksitout/booksitout-appsintoss',
-			icon: WebsiteIcon.github,
-			border: false,
-		},
 	],
 	description: {
 		short: `책벌레들의 독서생활을 조금 더 편하게`,
@@ -70,7 +55,7 @@ const portfolioBooksitout: Product = {
 		'내 독서 기록을 공유하고 얘기를 나눌 수 있는 커뮤니티',
 	],
 	demoImages: [],
-	technologyUsed: [TechnologyData.java, TechnologyData.kotlin, TechnologyData.spring, TechnologyData.springSecurity, TechnologyData.springCloud, TechnologyData.gradle, TechnologyData.react, TechnologyData.redux, TechnologyData.bootstrap, TechnologyData.redux, TechnologyData.python],
+	technologyUsed: [TechnologyData.java, TechnologyData.kotlin, TechnologyData.spring, TechnologyData.springSecurity, TechnologyData.springCloud, TechnologyData.gradle, TechnologyData.react, TechnologyData.redux, TechnologyData.bootstrap, TechnologyData.python],
 	challenges: [
 		`
 			거의 반년동안 계속적으로 프로젝트를 진행하면서 초반에 짠 코드들이 후반에 가서는 기술적 부채처럼 느껴졌고, 

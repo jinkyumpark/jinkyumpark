@@ -11,7 +11,7 @@ const PortfolioSection: React.FC<{ products: Product[] }> = ({products}) => {
                 <Row>
                     {products.slice(0, 6).map((portfolio) => {
                         return (
-                            <Col>
+                            <Col key={portfolio.name.url}>
                                 <ProductCard product={portfolio} color={`white`}/>
                             </Col>
                         )

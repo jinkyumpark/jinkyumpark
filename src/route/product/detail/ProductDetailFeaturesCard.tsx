@@ -14,7 +14,7 @@ const ProductDetailFeaturesCard: React.FC<{ product: Product }> = ({product}) =>
                     {
                         product.features.map((feature) => {
                             return (
-                                <ListItem>{feature}</ListItem>
+                                <ListItem key={feature}>{feature}</ListItem>
                             )
                         })
                     }

@@ -15,7 +15,7 @@ const ProductDetailExplanationCard: React.FC<{ product: Product }> = ({product})
                     {
                         product.explanations.map((explanation) => {
                             return (
-                                <ListItem>{explanation}</ListItem>
+                                <ListItem key={explanation}>{explanation}</ListItem>
                             )
                         })
                     }

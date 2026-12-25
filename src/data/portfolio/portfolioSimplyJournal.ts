@@ -1,6 +1,5 @@
 import Product from "../../model/Product";
 import ProductStatus from "../../model/ProductStatus";
-import WebsiteIcon from "../websiteIcon";
 import demo from '../../images/demo/simplyjournal.jpeg'
 
 const portfolioSimplyJournal: Product = {
@@ -14,13 +13,7 @@ const portfolioSimplyJournal: Product = {
 	icon: '',
 	thumbnailImage: demo,
 	detailImage: demo,
-	link: [
-		{
-			link: `https://github.com/jinkyumpark/simply-journal`,
-			icon: WebsiteIcon.github,
-			border: false,
-		},
-	],
+	link: [],
 	description: {
 		short: `매일 간단하게 한 줄씩이라도, 일기로 추억하게`,
 		medium: ``,

@@ -15,36 +15,36 @@ const WebsiteLink: React.FC<Props> = ({ link, icon, border = false, margin = 5 }
 	const resolvedIcon = (isDark && icon === WebsiteIcon.github) ? WebsiteIcon.githubLight : icon
 
 	return (
-		<Link target='_blank' rel='noreferrer' href={link} margin={margin}>
-			<Image src={resolvedIcon} alt={`${link}-icon`} border={border} />
+		<Link target='_blank' rel='noreferrer' href={link} $margin={margin}>
+			<Image src={resolvedIcon} alt={`${link}-icon`} $border={border} />
 		</Link>
 	)
 }
 
 interface LinkProps {
-    margin: number
+    $margin: number
 }
 
 const Link = styled.a.attrs<LinkProps>({
 	className: ``,
 })`
-	margin-left: ${(props) => props.margin}px;
-	margin-right: ${(props) => props.margin}px;
+	margin-left: ${(props) => props.$margin}px;
+	margin-right: ${(props) => props.$margin}px;
 
     z-index: 5;
 `
 
 interface ImageProps {
-    border: boolean
+    $border: boolean
 }
 
 const Image = styled.img.attrs<ImageProps>({
 	className: `img-responsive rounded-circle link-hover-effect`,
 })`
     width: 40px;
-    border-style: ${props => props.border && 'solid'};
-    border-width: ${props => props.border && '0.1px'};
-    border-color: ${props => props.border && 'rgb(200, 200, 200)'};
+    border-style: ${props => props.$border && 'solid'};
+    border-width: ${props => props.$border && '0.1px'};
+    border-color: ${props => props.$border && 'rgb(200, 200, 200)'};
 `
 
 export default WebsiteLink

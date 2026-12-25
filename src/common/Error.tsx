@@ -18,13 +18,15 @@ const Error: React.FC<Props> = ({ message, delay = 500, mt = 20 }) => {
 	const [showing, setShowing] = useState(false)
 
 	useEffect(() => {
-		setTimeout(() => {
+		const timer = setTimeout(() => {
 			setShowing(true)
 		}, delay)
-	}, [])
+
+		return () => clearTimeout(timer)
+	}, [delay])
 
 	return (
-		<Container mt={mt}>
+		<Container $mt={mt}>
 			{showing && (
 				<>
 					<ErrorIcon />
@@ -37,13 +39,13 @@ const Error: React.FC<Props> = ({ message, delay = 500, mt = 20 }) => {
 }
 
 interface ContainerProps {
-	mt: number
+	$mt: number
 }
 
 const Container = styled.div.attrs<ContainerProps>({
 	className: `text-center`,
 })`
-	margin-top: ${(props) => props.mt}px;
+	margin-top: ${(props) => props.$mt}px;
 `
 
 const ErrorIcon = styled(ReactIcons.error).attrs({

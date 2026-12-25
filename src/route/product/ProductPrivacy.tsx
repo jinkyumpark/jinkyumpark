@@ -22,7 +22,7 @@ const ProductPrivacy = () => {
         return <Error message={errorMessage}/>
     }
 
-    return <div className='container mt-5 mb-5'>{parse(privacyPolicy)}</div>
+    return <div className='container mt-5 mb-5' style={{overflowWrap: 'anywhere'}}>{parse(privacyPolicy)}</div>
 }
 
 export default ProductPrivacy

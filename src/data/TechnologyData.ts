@@ -4,7 +4,7 @@ import swiftui from '../images/technology/app/swiftui.png'
 
 import jpa from '../images/technology/backend/jpa.png'
 import spring from '../images/technology/backend/spring.png'
-import springCloud from '../images/technology/backend/spring.png'
+import springCloud from '../images/technology/backend/spring-cloud.png'
 import springSecurity from '../images/technology/backend/spring-security.png'
 
 import mysql from '../images/technology/db/mysql.png'

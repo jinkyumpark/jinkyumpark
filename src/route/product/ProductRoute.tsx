@@ -11,18 +11,18 @@ const ProductRoute = () => {
             <RouteTitle>제품</RouteTitle>
             <RouteSubTitle>서비스 중이거나 포기한 제품들</RouteSubTitle>
 
-            <MarginRow m={40}/>
+            <MarginRow $m={40}/>
 
             <div className='row justify-content-start'>
                 {portfolioData.map((product) => {
                     return (
-                        <div className='col-xs-12 col-lg-6 col-xl-4 mb-4'>
+                        <div key={product.name.url} className='col-xs-12 col-lg-6 col-xl-4 mb-4'>
                             <Card>
                                 <Card.Body>
                                     <ProductCard product={product} secondary={true}/>
                                 </Card.Body>
                             </Card>
-                            <MarginRow m={20}/>
+                            <MarginRow $m={20}/>
                         </div>
                     )
                 })}

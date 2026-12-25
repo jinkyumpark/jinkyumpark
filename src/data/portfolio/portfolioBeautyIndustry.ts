@@ -3,7 +3,6 @@ import ProductStatus from "../../model/ProductStatus";
 
 import demo from '../../images/demo/beauty99.png'
 import icon from '../../images/icons/beautyIndustry.png'
-import WebsiteIcon from "../websiteIcon";
 
 const portfolioBeautyIndustry: Product = {
 	id: 6,
@@ -14,13 +13,7 @@ const portfolioBeautyIndustry: Product = {
 		url: 'beauty-industry',
 	},
 	icon: icon,
-	link: [
-        {
-            link: 'https://github.com/jinkyumpark/beauty-industry',
-            icon: WebsiteIcon.github,
-            border: false
-        },
-    ],
+	link: [],
 	thumbnailImage: demo,
 	detailImage: demo,
 	description: {

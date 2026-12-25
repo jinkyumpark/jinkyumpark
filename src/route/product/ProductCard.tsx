@@ -10,39 +10,42 @@ interface Props {
 }
 
 const ProductCard: React.FC<Props> = ({product, color, secondary = false}) => {
-    const portfolioDetailUrl = `products/${product.name.url}`
+    const portfolioDetailUrl = `/products/${product.name.url}`
     const externalLinks = product.link.filter((l) => !l.link.includes('github.com'))
 
     return (
         <>
             <ProductStatusBadge status={product.status}/>
 
-            <Link href={portfolioDetailUrl} color={color}>
-                <ThumbnailWrapper>
+            <ThumbnailWrapper>
+                <Link href={portfolioDetailUrl} $color={color}>
                     <Image src={product.thumbnailImage} alt={`${product.name.english} thumbnail`}/>
-                    {externalLinks.length > 0 && (
-                        <LinkOverlay onClick={(e) => e.stopPropagation()}>
-                            {externalLinks.map((link) => (
-                                <LinkIcon
-                                    key={link.link}
-                                    href={link.link}
-                                    target="_blank"
-                                    rel="noreferrer"
-                                    onClick={(e) => e.stopPropagation()}
-                                >
-                                    <LinkIconImage src={link.icon} alt="" />
-                                </LinkIcon>
-                            ))}
-                        </LinkOverlay>
-                    )}
-                </ThumbnailWrapper>
+                </Link>
+                {externalLinks.length > 0 && (
+                    <LinkOverlay>
+                        {externalLinks.map((link) => (
+                            <LinkIcon
+                                key={link.link}
+                                href={link.link}
+                                target="_blank"
+                                rel="noreferrer"
+                            >
+                                <LinkIconImage src={link.icon} alt="" />
+                            </LinkIcon>
+                        ))}
+                    </LinkOverlay>
+                )}
+            </ThumbnailWrapper>
 
-                <h3 className='mt-3 d-flex justify-content-center force-1-line'>
-                    <img src={product.icon}
-                         alt={'icon'}
-                         style={{width: '30px', height: '30px'}}
-                         className={'rounded me-2'}
-                    />
+            <Link href={portfolioDetailUrl} $color={color}>
+                <h3 className='mt-3 d-flex justify-content-center'>
+                    {product.icon &&
+                        <img src={product.icon}
+                             alt={'icon'}
+                             style={{width: '30px', height: '30px'}}
+                             className={'rounded me-2 flex-shrink-0'}
+                        />
+                    }
 
                     {product.name.korean} ({product.participants.length}명)
                 </h3>
@@ -53,12 +56,12 @@ const ProductCard: React.FC<Props> = ({product, color, secondary = false}) => {
     )
 }
 
-const Link = styled.a.attrs<{ color?: string }>({})`
+const Link = styled.a.attrs<{ $color?: string }>({})`
     text-decoration: none;
-    color: ${props => props.color == null ? 'var(--text-primary)' : props.color};
+    color: ${props => props.$color == null ? 'var(--text-primary)' : props.$color};
 
     &:hover {
-        color: ${props => props.color == null ? 'var(--text-primary)' : props.color};
+        color: ${props => props.$color == null ? 'var(--text-primary)' : props.$color};
     }
 `;
 
