@@ -21,8 +21,6 @@ interface Product {
 
     developmentStartDate?: Date
 
-    db: ProductDb
-
     explanations: string[]
 }
 
@@ -48,11 +46,6 @@ interface ProductParticipant {
     name: string
     url: string
     position: string
-}
-
-interface ProductDb {
-    images: string[]
-    explanations: string[]
 }
 
 export default Product

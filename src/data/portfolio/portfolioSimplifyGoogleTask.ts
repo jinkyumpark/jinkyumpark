@@ -43,7 +43,6 @@ const portfolioSimplifyGoogleTask: Product = {
             position: 'Developer'
         }
     ],
-    db: {images: [], explanations: []},
     explanations: [
         "Google Chrome Extension의 기본적인 기능만 사용했습니다.",
         "특정 사이트 (Google Task)에 접속했을 때의 HTML, CSS를 조작하는 방식입니다.",

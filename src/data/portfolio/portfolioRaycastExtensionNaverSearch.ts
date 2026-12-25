@@ -31,11 +31,6 @@ const portfolioRaycastExtensionNaverSearch: Product = {
         `Open Source에 기여하는게 처음이라 PR을 올린 뒤에 리뷰를 받았는데, 이 수정 사항을 어떻게 다시 PR에 반영해야 할지 등 기초적인 것에서 생각보다 헤맸습니다.`
     ],
 
-    db: {
-        images: [],
-        explanations: [],
-    },
-
     demoImages: [],
 
     description: {

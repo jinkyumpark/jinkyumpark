@@ -45,11 +45,6 @@ const portfolioPianoman: Product = {
 		},
 	],
 
-	db: {
-		images: [],
-		explanations: [],
-	},
-
 	explanations: [
 		
 	]

@@ -69,11 +69,6 @@ const portfolioLostThings: Product = {
 	thumbnailImage: thumbnail,
 	detailImage: thumbnail,
 
-	db: {
-		images: [],
-		explanations: [],
-	},
-
 	explanations: [
 		`토스 AppsInToss 플랫폼의 WebView 미니앱으로 개발`,
 		`TDS(Toss Design System) 컴포넌트를 활용한 네이티브급 UI/UX`,

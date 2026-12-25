@@ -86,14 +86,6 @@ const portfolioBooksitout: Product = {
 	thumbnailImage: booksitout,
 	detailImage: booksitout,
 
-	db: {
-		images: ['https://user-images.githubusercontent.com/61900235/238193432-0e162c56-8b14-44b2-a498-ffb9c254b451.png'],
-		explanations: [
-			`MSA로 구성을 변경하면서 JOIN을 할 수 없게 되어 비정규화를 진행했습니다.`,
-			`약 50만건의 책 데이터를 적재하면서 MySQL의 Architecture에 대한 이해를 바탕으로 SQL을 최적화한 경험이 있습니다.`,
-		]
-	},
-
 	explanations: [
 		`Spring Cloud 기반 8개로 구성된 MSA 구축, AWS에 Docker로 Github Actions를 사용해 CI/CD로 배포, SQS로 비동기 통신`,
 		`Spring Batch를 사용한 약 50만건의 자체 책 DB 구축, SQL 최적화, 데이터 정규화 작업`,

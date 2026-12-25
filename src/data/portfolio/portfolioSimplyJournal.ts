@@ -40,11 +40,6 @@ const portfolioSimplyJournal: Product = {
 		}
 	],
 
-	db: {
-		images: [],
-		explanations: [],
-	},
-
 	explanations: [
 		
 	]

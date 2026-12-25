@@ -37,11 +37,6 @@ const portfolioBoldPeople: Product = {
 			position: '',
 		},
 	],
-	db: {
-		images: [],
-		explanations: [],
-	},
-
 	explanations: [
 		
 	]

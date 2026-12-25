@@ -76,15 +76,6 @@ const portfolioSubstrack: Product = {
     thumbnailImage: demo,
     detailImage: demo,
 
-    db: {
-        images: [],
-        explanations: [
-            `UserSubscription이 Subscription을 Reference하는 극히 단순한 구조로 되어 있습니다.`,
-            `Subscription은 Cloudkit의 Public Container에 저장해서 가져오고, UserSubscription은 Private Container에 저장했습니다.`,
-            `추후에 계좌 정보, 유저가 직접 구독 추가도 고민중에 있습니다.`,
-        ]
-    },
-
     explanations: [
         `SwiftUI의 기본 기능과 Human Interface Guideline을 가능한 한 따라 Apple이 만든 기본 iOS앱 같은 느낌을 주려고 했습니다.`,
         `설정은 UserDefaults에서 관리하고, 나머지 데이터는 CoreData에서 관리한 다음 CloudKit에 sync 했습니다.`,

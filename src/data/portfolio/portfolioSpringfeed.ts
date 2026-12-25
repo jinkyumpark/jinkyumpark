@@ -2,7 +2,6 @@ import Product from "../../model/Product";
 import ProductStatus from "../../model/ProductStatus";
 import WebsiteIcon from "../websiteIcon";
 import demo from '../../images/demo/springfeed.jpeg'
-import erd from '../../images/erd/springfeed-er.png'
 import TechnologyData from "../TechnologyData";
 
 const portfolioSpringfeed: Product = {
@@ -85,14 +84,6 @@ const portfolioSpringfeed: Product = {
             position: 'Backend Developer',
         },
     ],
-
-    db: {
-        images: [erd],
-        explanations: [
-            'DB에 대한 이해도 부족하고, 좋은  Practice를 학원에서 배우지도 못해 절대 좋은 DB 설계라고 말할 수는 없습니다.',
-            '또, PL/SQL을 썼기 때문에 DB내에서 모든 Business Logic을 처리하고, MyBatis로 단순 CRUD만 Application Level에서 처리하는 기이한 구조로 되어 있습니다.',
-        ],
-    },
 
     explanations: [
         `

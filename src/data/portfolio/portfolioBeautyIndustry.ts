@@ -38,11 +38,6 @@ const portfolioBeautyIndustry: Product = {
 		},
 	],
     
-	db: {
-		images: [],
-		explanations: [],
-	},
-
 	explanations: [
 		
 	]

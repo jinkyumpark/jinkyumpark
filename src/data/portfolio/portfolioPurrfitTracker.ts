@@ -75,14 +75,6 @@ const portfolioPurrfitTracker: Product = {
 		},
 	],
 
-	db: {
-		images: [],
-		explanations: [
-			'수입처와 수입이 Many to One인 단순한 구조입니다.',
-			'통계 처리를 위해 caching을 어디까지 해야 하나 고민이 많았습니다. (결국 일단은 하지 않기로 했습니다)'
-		],
-	},
-
 	explanations: [
 		'SwiftUI와 Swift Data를 사용해 단순 CRUD 기능 + CRUD 된 데이터를 바탕으로 통계 처리를 했습니다. (처리된 통계 보여주는건 Swift Charts 사용)',
 		'데이터를 보지는 않았지만, 개인적으로 느끼기에 PMF가 있지 않을까 해서 고도화를 위해 확장성을 고려해서 개발했습니다.'

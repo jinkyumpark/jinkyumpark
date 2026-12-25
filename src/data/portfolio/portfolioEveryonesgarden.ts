@@ -4,7 +4,6 @@ import WebsiteIcon from "../websiteIcon";
 
 import thumbnailImage from '../../images/demo/everyonesgarden.jpeg'
 import demo2 from '../../images/demo/everyonesgarden-v2.png'
-import erd from '../../images/erd/everyonesgarden-erd.png'
 import TechnologyData from "../TechnologyData";
 
 const portfolioEveryonesGarden: Product = {
@@ -81,11 +80,6 @@ const portfolioEveryonesGarden: Product = {
 			position: `Frontend Developer`,
 		},
 	],
-
-	db: {
-		images: [erd],
-		explanations: [],
-	},
 
 	explanations: [
 		'Spring Security를 이용한 OAuth2 로그인 기능 구현',
