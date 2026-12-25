@@ -16,25 +16,25 @@ const IntroductionSection = ({introduction, websites}) => {
                      style={imageStyle}/>
                 <h2 className='force-1-line'>{parse(introduction.title)} </h2>
 
-                <p className='lead col-xs-12 col-lg-10 mt-3 text-start text-md-center'>
+                <div className='lead col-xs-12 col-lg-10 mt-3 mb-3 text-start text-md-center'>
                     <div className='d-none d-md-block'>
                         {
-                            introduction.summaries.map((summary) => <div>{parse(summary)}</div>)
+                            introduction.summaries.map((summary) => <div key={summary}>{parse(summary)}</div>)
                         }
                     </div>
 
                     <div className='d-md-none'>
                         <ul>
                             {
-                                introduction.summaries.map((summary) => <li className='mt-1'>{parse(summary)}</li>)
+                                introduction.summaries.map((summary) => <li key={summary} className='mt-1'>{parse(summary)}</li>)
                             }
                         </ul>
                     </div>
-                </p>
+                </div>
             </div>
 
             {
-                websites.map((website) => <WebLink website={website} border={website.border}/>)
+                websites.map((website) => <WebLink key={website.url} website={website} border={website.border}/>)
             }
         </Container>
     )

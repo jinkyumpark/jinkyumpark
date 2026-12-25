@@ -12,14 +12,14 @@ const ProductDetailBasicInfoCard: React.FC<{ product: Product }> = ({product}) =
         <CardContainer>
             <Card.Body>
                 <NameContainer>
-                    <Logo src={product.icon}></Logo>
+                    {product.icon && <Logo src={product.icon} alt=""/>}
                     <KoreanName>{product.name.korean}</KoreanName>
                     <EnglishName>{product.name.english}</EnglishName>
                 </NameContainer>
 
                 <h5 className='text-muted text-center'>{product.description.short}</h5>
 
-                <MarginRow m={30}/>
+                <MarginRow $m={30}/>
 
                 <DescriptionContainer>
                     <Description>
@@ -27,11 +27,11 @@ const ProductDetailBasicInfoCard: React.FC<{ product: Product }> = ({product}) =
                     </Description>
                 </DescriptionContainer>
 
-                <MarginRow m={30}/>
+                <MarginRow $m={30}/>
 
                 <LinkContainer>
-                    {product.link.map((link) => [<WebsiteLink link={link.link} icon={link.icon}
-                                                              border={link.border}/>])}
+                    {product.link.map((link) => <WebsiteLink key={link.link} link={link.link} icon={link.icon}
+                                                             border={link.border}/>)}
                 </LinkContainer>
             </Card.Body>
         </CardContainer>

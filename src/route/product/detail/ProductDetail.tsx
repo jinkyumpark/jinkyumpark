@@ -23,22 +23,20 @@ const ProductDetail = () => {
         sub: `URL을 다시 확인하거나 있는 제품인지 다시 확인해 주세요.`,
     }
 
-    const [product, setProduct] = React.useState<Product | null>(null)
+    const product: Product | undefined = PortfolioData.find((p) => p.name.url.toUpperCase() === productName?.toUpperCase())
+
     useEffect(() => {
-        const productCandidate = PortfolioData.filter((p) => p.name.url.toUpperCase() === productName?.toUpperCase())
+        if (product === undefined) return
 
-        if (productCandidate.length !== 0) {
-            setProduct(productCandidate[0])
-            if (language?.toUpperCase() == 'KOREAN') {
-                document.title = `${productCandidate[0].name.korean ?? '오류'} | ${productCandidate[0].description.short}`
-            } else if (language?.toUpperCase() == 'JAPANESE') {
-            } else {
-                document.title = `${productCandidate[0].name.english ?? 'ERROR'}`
-            }
+        if (language?.toUpperCase() == 'KOREAN') {
+            document.title = `${product.name.korean ?? '오류'} | ${product.description.short}`
+        } else if (language?.toUpperCase() == 'JAPANESE') {
+        } else {
+            document.title = `${product.name.english ?? 'ERROR'}`
         }
-    }, [productName])
+    }, [product, language])
 
-    if (product === null) {
+    if (product === undefined) {
         return <Error message={errorMessage} mt={100}/>
     }
 
@@ -46,14 +44,14 @@ const ProductDetail = () => {
         <Container>
             <Row>
                 <FullContainer>
-                    <img src={product.detailImage} alt={`${product.name}`} className='img-fluid rounded border w-100'/>
+                    <img src={product.detailImage} alt={product.name.korean} className='img-fluid rounded border w-100'/>
                 </FullContainer>
-                <MarginRow m={5}/>
+                <MarginRow $m={5}/>
 
                 <FullContainer>
                     <ProductDetailBasicInfoCard product={product}/>
                 </FullContainer>
-                <MarginRow m={5}/>
+                <MarginRow $m={5}/>
 
                 {(product.features.length > 0 || product.technologyUsed.length > 0) && <>
                     <>
@@ -69,31 +67,31 @@ const ProductDetail = () => {
                             </HalfContainer>
                         }
                     </>
-                    <MarginRow m={5}/>
+                    <MarginRow $m={5}/>
                 </>}
 
                 {product.explanations.length > 0 && <>
                     <FullContainer>
                         <ProductDetailExplanationCard product={product}/>
                     </FullContainer>
-                    <MarginRow m={5}/>
+                    <MarginRow $m={5}/>
                 </>}
 
                 {product.challenges.length > 0 && <>
                     <FullContainer>
                         <PortfolioDifficultyCard product={product}/>
                     </FullContainer>
-                    <MarginRow m={5}/>
+                    <MarginRow $m={5}/>
                 </>}
 
                 {PrivacyPolicy.has(product.name.url.toUpperCase()) && <>
                     <FullContainer>
                         <ProductDetailEtcCard product={product}/>
                     </FullContainer>
-                    <MarginRow m={5}/>
+                    <MarginRow $m={5}/>
                 </>}
 
-                <MarginRow m={20}/>
+                <MarginRow $m={20}/>
             </Row>
 
             <Footer compact/>

@@ -15,7 +15,7 @@ const ProductDetailTechnology: React.FC<{ product: Product }> = ({product}) => {
                     {
                         product.technologyUsed.map((technology) => {
                             return (
-                                <SimpleTechnologyIcon technology={technology}/>
+                                <SimpleTechnologyIcon key={technology.id} technology={technology}/>
                             )
                         })
                     }

@@ -1,17 +1,17 @@
 import styled from 'styled-components';
 
 interface MarginProps {
-    m?: number
+    $m?: number
 }
 
 const MarginRow = styled.div<MarginProps>`
-	margin-top: ${(props) => props.m ?? 20}px;
-	margin-bottom: ${(props) => props.m ?? 20}px;
+	margin-top: ${(props) => props.$m ?? 20}px;
+	margin-bottom: ${(props) => props.$m ?? 20}px;
 `
 
 const MarginCol = styled.div<MarginProps>`
-	margin-left: ${(props) => props.m ?? 20}px;
-	margin-right: ${(props) => props.m ?? 20}px;
+	margin-left: ${(props) => props.$m ?? 20}px;
+	margin-right: ${(props) => props.$m ?? 20}px;
 `;
 
 const FlexSpacer = styled.div`
