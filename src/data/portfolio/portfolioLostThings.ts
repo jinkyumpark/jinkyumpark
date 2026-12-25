@@ -1,7 +1,7 @@
 import Product from "../../model/Product";
 import ProductStatus from "../../model/ProductStatus";
 import WebsiteIcon from "../websiteIcon";
-import thumbnail from '../../images/demo/lost-things.png'
+import thumbnail from '../../images/demo/lost-things.jpeg'
 import TechnologyData from "../TechnologyData";
 
 const portfolioLostThings: Product = {
@@ -49,10 +49,12 @@ const portfolioLostThings: Product = {
 		`,
 	},
 	features: [
-		'새로운 분실물 목록 확인',
-		'관심 분실물 저장 및 관리',
-		'분실물 상세 정보 확인',
-		'토스 앱 내에서 자연스러운 UX 제공',
+		'경찰청, 항공사, 지하철 등에 흩어진 분실물을 1곳에서 검색',
+		'지역과 물품 종류로 골라 보기',
+		'사진, 발견 장소, 보관 장소의 전화번호와 지도 확인',
+		'키워드, 지역, 종류를 등록해 두면 새 분실물 알림',
+		'관심 있는 분실물 저장하고 공유하기',
+		'iOS 앱, 웹, 토스에서 모두 사용',
 	],
 	demoImages: [],
 	technologyUsed: [TechnologyData.typescript, TechnologyData.react],

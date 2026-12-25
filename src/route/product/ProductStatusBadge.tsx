@@ -1,28 +1,22 @@
 import React from 'react'
 import styled from 'styled-components';
-import {PORTFOLIO_STATUS_COLOR, PORTFOLIO_STATUS_LABEL} from '../../data/PortfolioStatusData';
+import {PORTFOLIO_STATUS_COLOR} from '../../data/PortfolioStatusData';
 import ProductStatus from "../../model/ProductStatus";
+import {useMessages} from "../../i18n/messages";
 
 const ProductStatusBadge: React.FC<{ status: ProductStatus }> = ({status}) => {
-    return <Container
-        $color={PORTFOLIO_STATUS_COLOR.get(status) ?? 'black'}>{PORTFOLIO_STATUS_LABEL.get(status)}</Container>
+    const t = useMessages()
+
+    return <Badge $color={PORTFOLIO_STATUS_COLOR.get(status) ?? 'black'}>{t.statusLabels[status]}</Badge>
 }
 
-const Container = styled.div.attrs<{ $color: string }>({
-    className: 'rounded'
-})`
-    position: absolute;
-
+const Badge = styled.span<{ $color: string }>`
+    flex: none;
+    padding: 3px 10px;
+    border-radius: 6px;
     background-color: ${props => props.$color};
     color: white;
-
-    padding: 10px;
-    margin-top: 5px;
-    margin-left: 5px;
-
-    width: 100px;
-
-    z-index: 10;
+    font-size: 13px;
 `
 
 export default ProductStatusBadge

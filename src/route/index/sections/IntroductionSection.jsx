@@ -1,49 +1,92 @@
 import React from 'react'
-import parse from 'html-react-parser'
 import styled from 'styled-components';
 import WebLink from "../../../common/WebLink";
 import Images from "../../../images/Images";
+import {useMessages} from "../../../i18n/messages";
 
-const IntroductionSection = ({introduction, websites}) => {
-    const imageStyle = {
-        width: '200px',
-    }
+const IntroductionSection = ({websites}) => {
+    const t = useMessages()
 
     return (
         <Container>
-            <div className='row justify-content-center mb-3'>
-                <img src={Images.profile} alt='jinkyumpark-profile' className='img-responsive rounded-circle mb-4'
-                     style={imageStyle}/>
-                <h2 className='force-1-line'>{parse(introduction.title)} </h2>
+            <Profile src={Images.profile} alt='jinkyumpark-profile'/>
 
-                <div className='lead col-xs-12 col-lg-10 mt-3 mb-3 text-start text-md-center'>
-                    <div className='d-none d-md-block'>
-                        {
-                            introduction.summaries.map((summary) => <div key={summary}>{parse(summary)}</div>)
-                        }
-                    </div>
+            <div>
+                <Title>{t.heroLines.map((line) => <span key={line}>{line} </span>)}</Title>
 
-                    <div className='d-md-none'>
-                        <ul>
-                            {
-                                introduction.summaries.map((summary) => <li key={summary} className='mt-1'>{parse(summary)}</li>)
-                            }
-                        </ul>
-                    </div>
-                </div>
+                <Summaries>
+                    {t.heroSummaries.map((summary) => <li key={summary}>{summary}</li>)}
+                </Summaries>
+
+                <Channels>
+                    {websites.map((website) => <WebLink key={website.url} website={website} border={website.border}/>)}
+                </Channels>
             </div>
-
-            {
-                websites.map((website) => <WebLink key={website.url} website={website} border={website.border}/>)
-            }
         </Container>
     )
 }
 
 const Container = styled.header.attrs({
-    className: 'container text-center pt-5 pb-5',
+    className: 'container',
 })`
-    overflow: hidden;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 32px 72px;
+    padding-top: 112px;
+    padding-bottom: 112px;
+    word-break: keep-all;
+
+    @media (max-width: 767.98px) {
+        flex-direction: column;
+        padding-top: 64px;
+        padding-bottom: 64px;
+        text-align: center;
+    }
+`
+
+const Profile = styled.img`
+    width: clamp(200px, 22vw, 260px);
+    height: clamp(200px, 22vw, 260px);
+    border-radius: 50%;
+    object-fit: cover;
+`
+
+const Title = styled.h1`
+    font-size: clamp(26px, 3.6vw, 44px);
+    line-height: 1.35;
+    margin: 0;
+
+    span {
+        display: block;
+    }
+`
+
+const Summaries = styled.ul`
+    display: table;
+    padding-left: 22px;
+    margin: 22px 0 28px;
+    font-size: 19px;
+    line-height: 1.8;
+    text-align: left;
+
+    @media (max-width: 767.98px) {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    color: var(--text-secondary);
+
+    li {
+        color: inherit;
+    }
+`
+
+const Channels = styled.div`
+    @media (min-width: 768px) {
+        margin-left: -1rem;
+    }
 `
 
 export default IntroductionSection

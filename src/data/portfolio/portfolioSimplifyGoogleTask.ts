@@ -6,7 +6,7 @@ import demo from '../../images/demo/simplifiedGoogleTask.png'
 
 const portfolioSimplifyGoogleTask: Product = {
     id: 10,
-    status: ProductStatus.PRODUCTION,
+    status: ProductStatus.GIVE_UP,
     name: {
         korean: '구글 테스크 청소기',
         english: 'Simplified Google Task',

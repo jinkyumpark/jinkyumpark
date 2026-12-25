@@ -8,11 +8,12 @@ interface Props {
     icon: any
     border?: boolean
     margin?: number
+    onDark?: boolean
 }
 
-const WebsiteLink: React.FC<Props> = ({ link, icon, border = false, margin = 5 }) => {
+const WebsiteLink: React.FC<Props> = ({ link, icon, border = false, margin = 5, onDark = false }) => {
 	const isDark = useDarkMode()
-	const resolvedIcon = (isDark && icon === WebsiteIcon.github) ? WebsiteIcon.githubLight : icon
+	const resolvedIcon = ((isDark || onDark) && icon === WebsiteIcon.github) ? WebsiteIcon.githubLight : icon
 
 	return (
 		<Link target='_blank' rel='noreferrer' href={link} $margin={margin}>

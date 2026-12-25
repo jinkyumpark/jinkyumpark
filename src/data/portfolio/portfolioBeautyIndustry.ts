@@ -34,7 +34,7 @@ const portfolioBeautyIndustry: Product = {
 		{
 			name: '승현',
 			url: '',
-			position: 'Desinger',
+			position: 'Designer',
 		},
 	],
     

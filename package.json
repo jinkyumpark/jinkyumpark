@@ -19,6 +19,8 @@
   },
   "scripts": {
     "start": "vite",
+    "fetch-posts": "node scripts/fetch-posts.mjs",
+    "prebuild": "npm run fetch-posts",
     "build": "vite build",
     "postbuild": "cp build/index.html build/404.html && cp CNAME ./build",
     "predeploy": "npm run build",

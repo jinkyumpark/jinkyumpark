@@ -1,7 +1,7 @@
 import Product from "../../model/Product";
 import ProductStatus from "../../model/ProductStatus";
 
-import demo from '../../images/demo/featureddays.png'
+import demo from '../../images/demo/featureddays.jpeg'
 import icon from '../../images/icons/featureddaysicon.png'
 import WebsiteIcon from "../websiteIcon";
 import TechnologyData from "../TechnologyData";
@@ -40,9 +40,13 @@ const portfolioFeaturedDays: Product = {
         `
     },
     features: [
-        `개인정보를 입력해 모든 사람의 인생에 중요한 날들을 자동으로 등록 (특정 나이까지, 정년까지, 평균 수명까지 등)`,
-        `나만의 카테고리를 등록하고 관련 기록을 모아두기 (메모, 사진 등)`,
-        `위젯, 알림, 즐겨찾기로 중요한 날을 놓치지 않기`,
+        '생일과 국적을 입력하면 정년, 평균 수명 등 인생의 중요한 날을 자동으로 계산',
+        '기념일, 목표, 출시일, 여행, 주거 등 카테고리에 맞춰 날을 기록하고, 나만의 카테고리 추가',
+        '여행 중 현지 시각과 환율, 진행 상황을 보고 지난 여행을 지도로 돌아보기',
+        '이벤트마다 체크리스트 만들기',
+        '연락처의 생일과 공휴일 불러오기',
+        '카테고리별로 원하는 시점에 알림',
+        '위젯, 실시간 현황, Apple Watch에서 남은 날 확인',
     ],
     demoImages: [],
     technologyUsed: [

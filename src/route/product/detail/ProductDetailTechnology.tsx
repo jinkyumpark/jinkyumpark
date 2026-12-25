@@ -1,71 +1,40 @@
 import React from 'react'
-import {Card} from 'react-bootstrap'
-import Product from '../../../model/Product'
-import Technology from '../../../model/Technology'
 import styled from 'styled-components';
-import {CardTitle} from '../../../common/commonStyle'
+import Technology from '../../../model/Technology'
 
-const ProductDetailTechnology: React.FC<{ product: Product }> = ({product}) => {
-    return (
-        <CardContainer>
-            <Card.Body>
-                <CardTitle>🤖 사용된 기술</CardTitle>
+const ProductDetailTechnology: React.FC<{ technologies: Technology[] }> = ({technologies}) => (
+    <List>
+        {technologies.map((technology) => (
+            <li key={technology.id}>
+                <img src={technology.icon} alt=''/>
+                {technology.name}
+            </li>
+        ))}
+    </List>
+)
 
-                <TechnologyContainer>
-                    {
-                        product.technologyUsed.map((technology) => {
-                            return (
-                                <SimpleTechnologyIcon key={technology.id} technology={technology}/>
-                            )
-                        })
-                    }
-                </TechnologyContainer>
-            </Card.Body>
-        </CardContainer>
-    )
-}
-
-const CardContainer = styled(Card)`
-    height: 100%;
-    padding: 10px;
-`;
-
-const SimpleTechnologyIcon: React.FC<{ technology: Technology }> = ({technology}) => {
-    return (
-        <TechnologyIconContainer>
-            <Image src={technology.icon} alt=""/>
-            <Name>{technology.name}</Name>
-        </TechnologyIconContainer>
-    )
-}
-
-const TechnologyIconContainer = styled.div`
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin: 8px;
-    width: 50px;
-`;
-
-const TechnologyContainer = styled.div`
+const List = styled.ul`
     display: flex;
     flex-wrap: wrap;
-    justify-content: flex-start;
-`;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
 
-const Image = styled.img.attrs({
-    className: 'img-fluid'
-})`
-    width: 30px;
-    height: 30px;
-`;
+    li {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 16px;
+        border-radius: 10px;
+        background: var(--bg-secondary);
+    }
 
-const Name = styled.div.attrs({
-    className: 'text-secondary clamp-1-line'
-})`
-    font-size: 12px;
-    margin-top: 4px;
-    text-align: center;
-`;
+    img {
+        width: 28px;
+        height: 28px;
+        object-fit: contain;
+    }
+`
 
 export default ProductDetailTechnology
