@@ -38,12 +38,12 @@ const ProductCard: React.FC<Props> = ({product, color, secondary = false}) => {
             </ThumbnailWrapper>
 
             <Link href={portfolioDetailUrl} $color={color}>
-                <h3 className='mt-3 d-flex justify-content-center force-1-line'>
+                <h3 className='mt-3 d-flex justify-content-center'>
                     {product.icon &&
                         <img src={product.icon}
                              alt={'icon'}
                              style={{width: '30px', height: '30px'}}
-                             className={'rounded me-2'}
+                             className={'rounded me-2 flex-shrink-0'}
                         />
                     }
 
