@@ -29,21 +29,6 @@ const portfolioBooksitout: Product = {
 			icon: WebsiteIcon.toss,
 			border: false,
 		},
-		{
-			link: 'https://github.com/booksitout/booksitout-client',
-			icon: WebsiteIcon.github,
-			border: false,
-		},
-		{
-			link: 'https://github.com/booksitout/booksitout-server',
-			icon: WebsiteIcon.github,
-			border: false,
-		},
-		{
-			link: 'https://github.com/booksitout/booksitout-appsintoss',
-			icon: WebsiteIcon.github,
-			border: false,
-		},
 	],
 	description: {
 		short: `책벌레들의 독서생활을 조금 더 편하게`,

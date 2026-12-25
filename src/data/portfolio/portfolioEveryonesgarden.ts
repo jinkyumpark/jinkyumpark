@@ -22,11 +22,6 @@ const portfolioEveryonesGarden: Product = {
 	detailImage: demo2,
 	link: [
 		{
-			link: `https://everyones-garden.com`,
-			icon: `https://avatars.githubusercontent.com/u/130581559?s=200&v=4`,
-			border: true,
-		},
-		{
 			link: `https://github.com/everyone-s-garden/everyone-garden-back`,
 			icon: WebsiteIcon.github,
 			border: false,
